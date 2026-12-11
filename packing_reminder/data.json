@@ -1,0 +1,96 @@
+{
+  "trip": {
+    "type": "College Trip / Tour",
+    "items": [
+      {
+        "name": "Phone",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Phone charger",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Wallet / cash",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "College ID card",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Earphones",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Tickets",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Parent consent letter",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Medicines",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Umbrella / raincoat",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Clothes (3 sets)",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Collage uniform",
+        "important": true,
+        "packed": true
+      },
+      {
+        "name": "Water bottle",
+        "important": false,
+        "packed": false
+      },
+      {
+        "name": "Toothbrush and paste",
+        "important": false,
+        "packed": false
+      },
+      {
+        "name": "Power bank",
+        "important": false,
+        "packed": false
+      },
+      {
+        "name": "Extra footwear",
+        "important": false,
+        "packed": false
+      },
+      {
+        "name": "Camera",
+        "important": false,
+        "packed": false
+      },
+      {
+        "name": "Plastic cover for gadgets",
+        "important": false,
+        "packed": false
+      }
+    ]
+  },
+  "forgotten": {
+    "Earphones": 1,
+    "Collage uniform": 1
+  }
+}
